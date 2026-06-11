@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sonal · the mom who codes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#F5F0E6;
+    --espresso:#3B2A22;
+    --terracotta:#C16A4A;
+    --olive:#7A7A52;
+    --gold:#C9A24B;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    background:var(--ivory);
+    color:var(--espresso);
+    font-family:'DM Sans',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:48px 22px 60px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:100%;max-width:420px;text-align:center}
+
+  .avatar{
+    width:96px;height:96px;border-radius:50%;
+    margin:0 auto 20px;
+    object-fit:cover;
+    border:2px solid var(--gold);
+    background:var(--espresso);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Playfair Display',serif;font-weight:900;
+    font-size:38px;color:var(--ivory);
+  }
+
+  h1{
+    font-family:'Playfair Display',serif;
+    font-weight:900;
+    font-size:30px;
+    letter-spacing:-0.5px;
+    margin-bottom:6px;
+  }
+  .handle{color:var(--terracotta);font-weight:700;font-size:15px;margin-bottom:10px}
+  .bio{font-size:14.5px;line-height:1.55;color:var(--olive);max-width:300px;margin:0 auto 32px}
+
+  .links{display:flex;flex-direction:column;gap:13px}
+  a.link{
+    display:flex;align-items:center;gap:14px;
+    text-decoration:none;
+    background:#fff;
+    color:var(--espresso);
+    border:1.5px solid rgba(59,42,34,0.10);
+    border-radius:14px;
+    padding:15px 18px;
+    font-weight:500;font-size:15.5px;
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  a.link:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(59,42,34,0.10);
+    border-color:var(--terracotta);
+  }
+  a.link:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .ic{
+    width:34px;height:34px;flex:0 0 34px;
+    border-radius:9px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--ivory);
+  }
+  .ic svg{width:19px;height:19px}
+  .label{flex:1;text-align:left}
+  .arrow{color:var(--olive);font-size:18px}
+
+  footer{margin-top:34px;font-size:12.5px;color:var(--olive);letter-spacing:.3px}
+  footer b{color:var(--espresso);font-weight:700}
+
+  @media (prefers-reduced-motion: reduce){
+    a.link{transition:none}
+    a.link:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="avatar">S</div>
+    <h1>Sonal</h1>
+    <div class="handle">@the_mom_who_codes</div>
+    <p class="bio">CS Professor · EdTech founder · building AI in public, one day at a time.</p>
+
+    <nav class="links">
+      <a class="link" href="https://www.linkedin.com/in/drsonalkukreja/" target="_blank" rel="noopener">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="#C16A4A"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.001A2.5 2.5 0 014.98 3.5zM3 8.98h4V21H3V8.98zM9 8.98h3.84v1.64h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.14V21h-4v-5.36c0-1.28-.02-2.92-1.78-2.92-1.78 0-2.05 1.39-2.05 2.83V21H9V8.98z"/></svg>
+        </span>
+        <span class="label">LinkedIn</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a class="link" href="https://github.com/the-mom-who-codes" target="_blank" rel="noopener">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="#3B2A22"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49l-.01-1.7c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05a9.36 9.36 0 015 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9l-.01 2.82c0 .27.18.59.69.49A10.02 10.02 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+        </span>
+        <span class="label">GitHub</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a class="link" href="https://www.instagram.com/childrenwhocode" target="_blank" rel="noopener">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="#C9A24B"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.82c-3.15 0-3.52.01-4.76.07-1.15.05-1.77.24-2.18.41-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.17.41-.36 1.03-.41 2.18-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.05 1.15.24 1.77.41 2.18.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.17 1.03.36 2.18.41 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c1.15-.05 1.77-.24 2.18-.41.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.17-.41.36-1.03.41-2.18.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.05-1.15-.24-1.77-.41-2.18a3.6 3.6 0 00-.88-1.35 3.6 3.6 0 00-1.35-.88c-.41-.17-1.03-.36-2.18-.41-1.24-.06-1.61-.07-4.76-.07zM12 7.18a4.82 4.82 0 100 9.64 4.82 4.82 0 000-9.64zm0 7.95a3.13 3.13 0 110-6.26 3.13 3.13 0 010 6.26zm6.14-8.16a1.13 1.13 0 11-2.25 0 1.13 1.13 0 012.25 0z"/></svg>
+        </span>
+        <span class="label">Children Who Code</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a class="link" href="mailto:drsonalkukreja@gmail.com">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#7A7A52" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </span>
+        <span class="label">Collaborate / Email</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </nav>
+
+    <footer>Built in public by <b>Sonal</b></footer>
+  </main>
+</body>
+</html>
